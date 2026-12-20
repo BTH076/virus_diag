@@ -5,6 +5,8 @@ from pipeline.builder import PipelineBuilder
 
 
 def main():
+    from pathlib import Path
+    Path("data").mkdir(exist_ok=True)
     generate_patient_data()
     X_tr, X_te, y_tr, y_te = Dataset().split()
 
